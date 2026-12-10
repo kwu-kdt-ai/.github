@@ -41,7 +41,7 @@
 ## 👥 Members
 
 | 이름 | GitHub |
-|---|---|---|
+|---|---|
 | 권덕윤 | [@dukyoon13](https://github.com/dukyoon13) |
 | 김세호 | [@ccanna95168-hash](https://github.com/ccanna95168-hash) |
 | 박은비 | [@eunbipark0223-max](https://github.com/eunbipark0223-max) |
