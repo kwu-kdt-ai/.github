@@ -40,13 +40,13 @@
 
 ## 👥 Members
 
-| 이름 | 역할 | GitHub |
+| 이름 | GitHub |
 |---|---|---|
-| 장수연 | PM | [@syeonris72](https://github.com/syeonris72) |
-| 박은비 | Deputy PM | [@eunbipark0223-max](https://github.com/eunbipark0223-max) |
-| 전지혜 | 팀원 | [@jihye-jeon2](https://github.com/jihye-jeon2) |
-| 김세호 | 팀원 | [@ccanna95168-hash](https://github.com/ccanna95168-hash) |
-| 권덕윤 | 팀원 | [@dukyoon13](https://github.com/dukyoon13) |
+| 권덕윤 | [@dukyoon13](https://github.com/dukyoon13) |
+| 김세호 | [@ccanna95168-hash](https://github.com/ccanna95168-hash) |
+| 박은비 | [@eunbipark0223-max](https://github.com/eunbipark0223-max) |
+| 장수연 | [@syeonris72](https://github.com/syeonris72) |
+| 전지혜 | [@jihye-jeon2](https://github.com/jihye-jeon2) |
 
 ---
 
