@@ -38,10 +38,10 @@
 
 ## 프로젝트 한눈에 보기
 
-| 프로젝트 | 한 줄 소개 | 주요 기술 | 상태 |
-|---|---|---|:---:|
-| [졸음 가드](https://github.com/eunbipark0223-max/sleep_detector) | 상용차 운전자 졸음 감지 · 안전 대응 | Flutter · FastAPI · PyTorch · Gemini | 완료 |
-| [따릉이 수요 예측 · 재배치 지원](https://github.com/kwu-kdt-ai/seoul_bike) | 서울시 공공자전거 데이터 분석 웹 서비스 | FastAPI · scikit-learn · MLflow · Kakao Maps | 완료 |
+| 프로젝트 | 한 줄 소개 | 상태 |
+|---|---|:---:|
+| [졸음 가드](https://github.com/eunbipark0223-max/sleep_detector) | 상용차 운전자 졸음 감지 · 안전 대응 | 완료 |
+| [따릉이 수요 예측 · 재배치 지원](https://github.com/kwu-kdt-ai/seoul_bike) | 서울시 공공자전거 데이터 분석 웹 서비스 | 완료 |
 
 <!--
 새 프로젝트를 추가할 때:
