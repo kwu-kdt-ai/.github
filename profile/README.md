@@ -1,16 +1,16 @@
 <div align="center">
 
-# 빅데이터 기반 AI활용 앱&웹 개발자(풀스택) 취업캠프
+# 빅데이터 기반 AI활용 앱&웹 개발자(풀스택)
 
 </div>
 
-## 과정 정보
+## ℹ️ 정보
 
 | 훈련기관 | 훈련유형 | 훈련기간 | NCS 직무 |
 |:---:|:---:|:---:|:---:|
-| 메가스터디AI캠퍼스<br><br><sub>광운대학교 진행</sub> | K-디지털 트레이닝 | 2025.12.29 ~ 2026.12.07<br><br><sub>174일 · 1,080시간</sub> | 응용SW엔지니어링 |
+| 메가스터디AI캠퍼스 | K-디지털 트레이닝 | 2025.12.29 ~ 2026.12.07 (174일 · 1,080시간) | 응용SW엔지니어링 |
 
-## 팀원
+## 👥 팀원
 
 <div align="center">
 
@@ -26,14 +26,12 @@
 
 </div>
 
----
+## 📍 프로젝트 개요
 
-## 프로젝트 한눈에 보기
-
-| 프로젝트 | 한 줄 소개 | 상태 |
+| 프로젝트 | 프로젝트 소개 | 상태 |
 |---|---|:---:|
-| [졸음 가드](https://github.com/eunbipark0223-max/sleep_detector) | 상용차 운전자 졸음 감지 · 안전 대응 | 완료 |
-| [따릉이 수요 예측 · 재배치 지원](https://github.com/kwu-kdt-ai/seoul_bike) | 서울시 공공자전거 데이터 분석 웹 서비스 | 완료 |
+| [sleep_detector](https://github.com/eunbipark0223-max/sleep_detector) | 상용차 운전자 졸음 감지 및 능동형 안전 대응 서비스 | 완료 |
+| [seoul_bike](https://github.com/kwu-kdt-ai/seoul_bike) | 서울시 따릉이 데이터 분석 및 대여소 배치 예측 웹 서비스 | 완료 |
 
 <!--
 새 프로젝트를 추가할 때:
@@ -41,68 +39,116 @@
 2. 아래 "프로젝트 소개"에 같은 형식으로 "### [서비스 이름](레포 링크)" 섹션을 추가합니다.
 -->
 
----
+## 📢 프로젝트 소개
 
-## 프로젝트 소개
+### [sleep_detector](https://github.com/eunbipark0223-max/sleep_detector)
 
-### [졸음 가드](https://github.com/eunbipark0223-max/sleep_detector)
+> 스마트폰 카메라 1차 분석 + 서버 AI 2차 판정으로 운전자의 졸음 감지 후 단계별 경고 · 음성 퀴즈 · 휴게 안내 · 관리자 긴급 대응으로 졸음운전 사고 예방
 
-> 카메라로 운전자의 졸음을 감지하고, 단계별 경고와 관리자 긴급 대응으로 졸음운전 사고를 예방하는 서비스
+- **기간**: 2026.10.12 ~ 2026.11.26 (6주)<br>
+- **구성**: 기사 앱 · API 서버 · 관리자 웹<br>
+- **기술**: Flutter · ML Kit · FastAPI · PyTorch · Gemini · ChromaDB
 
-**기간** 2026.10.12 ~ 2026.11.26 (6주)<br>
-**구성** 기사 앱 · API 서버 · 관리자 웹<br>
-**기술** Flutter · ML Kit · FastAPI · PyTorch · Gemini · ChromaDB
-
-**배경**
-
+<details>
+<summary><b>📁 프로젝트 배경</b></summary>
+  
 - 졸음운전 사고 100건당 사망자 13.4명 (과속의 1.9배)
 - 사업용 화물차 사망률은 자가용의 2.8배
 - 휴게 규정(2시간 운전 후 15분 휴식)을 확인할 수단 부재
 
-**핵심 기능**
+</details>
 
+<details>
+<summary><b>📁 핵심 기능</b></summary>
+  
 - **2단계 졸음 판정**: 폰 ML Kit 1차 판정 → 서버 EAR + CNN(ResNet18) 2차 판정
 - **단계별 경고**: 졸음 횟수에 따라 1~3단계 경고, 음성 퀴즈 · 졸음쉼터 안내 · 휴식 타이머
 - **AI 보고서 · 챗봇**: Gemini · RAG(법령 근거) 기반 관리자 보고서와 규정 도우미
 - **관리자 관제**: 실시간 관제 · 긴급 알림 · 조치 완료 시 앱 경고 해제
 
-**성과**
+</details>
 
-| 눈 판정 정확도 | 평균 경고 지연 | RAG 정답률 | 서버 전송량 |
-|:---:|:---:|:---:|:---:|
-| **94.2%** | **0.21초** | **16% → 94%** | **90% 감소** |
+<details>
+<summary><b>📁 프로젝트 성과</b></summary>
 
-<br>
+<table>
+  <tbody>
+    <tr>
+      <td align="left">눈 판정 정확도</td>
+      <td align="center"><b>94.2%</b></td>
+    </tr>
+    <tr>
+      <td align="left">평균 경고 지연</td>
+      <td align="center"><b>0.21초</b></td>
+    </tr>
+    <tr>
+      <td align="left">RAG 정답률</td>
+      <td align="center"><b>16% → 94%</b></td>
+    </tr>
+    <tr>
+      <td align="left">서버 전송량</td>
+      <td align="center"><b>90% 감소</b></td>
+    </tr>
+  </tbody>
+</table>
 
-### [따릉이 수요 예측 · 재배치 지원](https://github.com/kwu-kdt-ai/seoul_bike)
+</details>
 
-> 대여소별 수요를 예측하고, 회원 · 기사 · 관리자 맞춤형 화면으로 자전거 재배치를 돕는 웹 서비스
+### [seoul_bike](https://github.com/kwu-kdt-ai/seoul_bike)
 
-**데이터** 2024년 따릉이 대여/반납 이력 약 2,820만 행 + 기상 · 인구 · 인프라 데이터<br>
-**구성** 수요 예측 파이프라인 · 회원/기사/관리자 웹<br>
-**기술** FastAPI · scikit-learn · MLflow · Kakao Maps
+> 서울시 공공자전거 따릉이의 수요 예측 및 관리자 · 기사 · 일반 회원 맞춤형 대시보드와 재배치 최적화 운영 지원 서비스
 
-**배경**
+- **데이터**: 2024년 따릉이 대여/반납 이력 약 2,820만 행 + 기상 · 인구 · 인프라 데이터<br>
+- **구성**: 수요 예측 파이프라인 · 회원/기사/관리자 웹<br>
+- **기술**: FastAPI · scikit-learn · MLflow · Kakao Maps
 
+<details>
+<summary><b>📁 프로젝트 배경</b></summary>
+  
 - 특정 시간대 · 지역에서 따릉이가 바닥나거나 넘쳐 나는 현상 반복
-- 분석 지역: 마포구 · 강서구(마곡) · 송파구 · 영등포구(여의도)
+- **분석 지역**: 마포구 · 강서구(마곡) · 송파구 · 영등포구(여의도)
 
-**핵심 기능**
+</details>
 
+<details>
+<summary><b>📁 핵심 기능</b></summary>
+  
 - **수요 예측**: 대여소별 다음 1시간 대여 · 반납 수요 예측 (MLflow 챔피언 모델)
 - **재배치 지원**: AI 추천 재배치 지시서, 기사용 경로 지도(카카오내비 연동)
 - **회원 기능**: QR 대여 · 반납, 고장 신고, 탄소 저감량 시각화
 - **관리자 대시보드**: Sankey · 히트맵 등 데이터 분석 화면
 
-**성과**
+</details>
 
-| 최종 모델 | 대여 수요 RMSLE | 반납 수요 RMSLE | 대여 수요 MAE |
-|:---:|:---:|:---:|:---:|
-| **Custom Stacking** | **0.489** | **0.471** | **1.41대** |
+<details>
+<summary><b>📁 프로젝트 성과</b></summary>
+
+<table>
+  <tbody>
+    <tr>
+      <td align="left">최종 모델</td>
+      <td align="center"><b>Custom Stacking</b></td>
+    </tr>
+    <tr>
+      <td align="left">대여 수요 RMSLE</td>
+      <td align="center"><b>0.489</b></td>
+    </tr>
+    <tr>
+      <td align="left">반납 수요 RMSLE</td>
+      <td align="center"><b>0.471</b></td>
+    </tr>
+    <tr>
+      <td align="left">대여 수요 MAE</td>
+      <td align="center"><b>1.41대</b></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
 
 ---
 
-## 기술 스택
+## ⚒️ 기술 스택
 
 | 분야 | 기술 |
 |:---:|---|
@@ -111,11 +157,3 @@
 | **AI · ML** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![W&B](https://img.shields.io/badge/W%26B-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black) |
 | **LLM · RAG** | ![Gemini](https://img.shields.io/badge/Gemini-4264D2?style=flat-square&logo=googlegemini&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square&logoColor=white) |
 | **DevOps · Infra** | ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
-
----
-
-<div align="center">
-
-Contact: kwukdtai@gmail.com
-
-</div>
