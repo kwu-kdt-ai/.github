@@ -1,12 +1,31 @@
 <div align="center">
 
+# 🤖 kwu-kdt-ai
+
 **빅데이터 기반 AI활용 앱&웹 개발자(풀스택) 과정 팀 프로젝트 저장소**
+
+과정에서 함께 만든 팀 프로젝트를 한곳에 모아 둡니다.
 
 </div>
 
 ---
 
-## 📌 Projects
+## 📂 프로젝트 한눈에 보기
+
+| 프로젝트 | 한 줄 소개 | 주요 기술 | 상태 |
+|---|---|---|---|
+| 😴 [sleep_detector](https://github.com/eunbipark0223-max/sleep_detector) | AI 기반 상용차 운전자 졸음 감지 및 능동형 안전 대응 서비스 | Flutter · FastAPI · PyTorch · Gemini RAG | ✅ 완료 |
+| 🚲 [seoul_bike](https://github.com/kwu-kdt-ai/seoul_bike) | 서울시 따릉이 데이터 분석 및 대여소 배치 예측 | FastAPI · scikit-learn · MLflow · Kakao Maps | ✅ 완료 |
+
+<!--
+새 프로젝트를 추가할 때:
+1. 위 표에 한 줄을 추가합니다. (상태 예: ✅ 완료 / 🚧 진행 중 / 📦 보관)
+2. 아래 "📌 프로젝트 소개"에 같은 형식으로 "### 아이콘 [레포 이름](링크) — 한 줄 제목" 섹션을 추가합니다.
+-->
+
+---
+
+## 📌 프로젝트 소개
 
 ### 😴 [sleep_detector](https://github.com/eunbipark0223-max/sleep_detector) — AI 기반 상용차 운전자 졸음 감지 및 능동형 안전 대응 서비스
 
@@ -22,7 +41,7 @@
   - 관리자 웹 실시간 관제 · 3단계 긴급 알림 · [조치완료]로 앱 단계 해제
 - **성과**: 눈 판정 정확도 94.2% · 평균 경고 지연 0.21초 · RAG 도입 후 정답률 16% → 94% · 서버 전송량 90% 감소
 
-### 🚲 [seoul_bike](https://github.com/kwukdtai/seoul_bike) — 서울시 따릉이 데이터 분석 및 대여소 배치 예측
+### 🚲 [seoul_bike](https://github.com/kwu-kdt-ai/seoul_bike) — 서울시 따릉이 데이터 분석 및 대여소 배치 예측
 
 > 따릉이 대여소별 수요를 예측하고, 관리자·기사·일반 회원 맞춤형 대시보드로 자전거 재배치를 지원하는 웹 서비스
 
@@ -37,7 +56,7 @@
 
 ---
 
-## 🛠 Tech Stack
+## 🛠 기술 스택
 
 | 분야 | 기술 |
 |---|---|
@@ -50,15 +69,47 @@
 
 ---
 
-## 👥 Members
+## 👥 팀원
 
-| 이름 | GitHub |
-|---|---|
-| 권덕윤 | [@dukyoon13](https://github.com/dukyoon13) |
-| 김세호 | [@ccanna95168-hash](https://github.com/ccanna95168-hash) |
-| 박은비 | [@eunbipark0223-max](https://github.com/eunbipark0223-max) |
-| 장수연 | [@syeonris72](https://github.com/syeonris72) |
-| 전지혜 | [@jihye-jeon2](https://github.com/jihye-jeon2) |
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/dukyoon13">
+        <img src="https://github.com/dukyoon13.png" width="100" alt="권덕윤"><br>
+        <b>권덕윤</b>
+      </a><br>
+      <sub>@dukyoon13</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/ccanna95168-hash">
+        <img src="https://github.com/ccanna95168-hash.png" width="100" alt="김세호"><br>
+        <b>김세호</b>
+      </a><br>
+      <sub>@ccanna95168-hash</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/eunbipark0223-max">
+        <img src="https://github.com/eunbipark0223-max.png" width="100" alt="박은비"><br>
+        <b>박은비</b>
+      </a><br>
+      <sub>@eunbipark0223-max</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/syeonris72">
+        <img src="https://github.com/syeonris72.png" width="100" alt="장수연"><br>
+        <b>장수연</b>
+      </a><br>
+      <sub>@syeonris72</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/jihye-jeon2">
+        <img src="https://github.com/jihye-jeon2.png" width="100" alt="전지혜"><br>
+        <b>전지혜</b>
+      </a><br>
+      <sub>@jihye-jeon2</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
