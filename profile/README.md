@@ -24,18 +24,11 @@
 
 <table>
   <tr>
-    <td align="center" width="140"><a href="https://github.com/dukyoon13"><img src="https://github.com/dukyoon13.png?size=160" width="80" height="80" alt="권덕윤"></a></td>
-    <td align="center" width="140"><a href="https://github.com/ccanna95168-hash"><img src="https://github.com/ccanna95168-hash.png?size=160" width="80" height="80" alt="김세호"></a></td>
-    <td align="center" width="140"><a href="https://github.com/eunbipark0223-max"><img src="https://github.com/eunbipark0223-max.png?size=160" width="80" height="80" alt="박은비"></a></td>
-    <td align="center" width="140"><a href="https://github.com/syeonris72"><img src="https://github.com/syeonris72.png?size=160" width="80" height="80" alt="장수연"></a></td>
-    <td align="center" width="140"><a href="https://github.com/jihye-jeon2"><img src="https://github.com/jihye-jeon2.png?size=160" width="80" height="80" alt="전지혜"></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="140"><b>권덕윤</b><br><sub><a href="https://github.com/dukyoon13">@dukyoon13</a></sub></td>
-    <td align="center" width="140"><b>김세호</b><br><sub><a href="https://github.com/ccanna95168-hash">@ccanna95168-hash</a></sub></td>
-    <td align="center" width="140"><b>박은비</b><br><sub><a href="https://github.com/eunbipark0223-max">@eunbipark0223-max</a></sub></td>
-    <td align="center" width="140"><b>장수연</b><br><sub><a href="https://github.com/syeonris72">@syeonris72</a></sub></td>
-    <td align="center" width="140"><b>전지혜</b><br><sub><a href="https://github.com/jihye-jeon2">@jihye-jeon2</a></sub></td>
+    <td align="center" width="120"><a href="https://github.com/dukyoon13"><img src="https://github.com/dukyoon13.png?size=160" width="80" height="80" alt="권덕윤"><br><b>권덕윤</b></a></td>
+    <td align="center" width="120"><a href="https://github.com/ccanna95168-hash"><img src="https://github.com/ccanna95168-hash.png?size=160" width="80" height="80" alt="김세호"><br><b>김세호</b></a></td>
+    <td align="center" width="120"><a href="https://github.com/eunbipark0223-max"><img src="https://github.com/eunbipark0223-max.png?size=160" width="80" height="80" alt="박은비"><br><b>박은비</b></a></td>
+    <td align="center" width="120"><a href="https://github.com/syeonris72"><img src="https://github.com/syeonris72.png?size=160" width="80" height="80" alt="장수연"><br><b>장수연</b></a></td>
+    <td align="center" width="120"><a href="https://github.com/jihye-jeon2"><img src="https://github.com/jihye-jeon2.png?size=160" width="80" height="80" alt="전지혜"><br><b>전지혜</b></a></td>
   </tr>
 </table>
 
