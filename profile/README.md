@@ -28,6 +28,8 @@
 
 ## 📍 프로젝트 개요
 
+🔗 [프로젝트 일정 및 관리](https://kwu-kdt-ai.github.io/)
+
 | 프로젝트 | 프로젝트 소개 | 상태 |
 |---|---|:---:|
 | [sleep_detector](https://github.com/eunbipark0223-max/sleep_detector) | 상용차 운전자 졸음 감지 및 능동형 안전 대응 서비스 | 완료 |
