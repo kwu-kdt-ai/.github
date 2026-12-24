@@ -29,6 +29,7 @@
 ## 📍 프로젝트 개요
 
 🔗 [프로젝트 일정 및 관리](https://kwu-kdt-ai.github.io/)
+<br>
 🔗 [프로젝트 Notion](https://pitch-stocking-a41.notion.site/AI-4408f1a411a480cf9c95ebf91dfa8c40?source=copy_link)
 
 | 프로젝트 | 프로젝트 소개 | 상태 |
