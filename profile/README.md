@@ -34,8 +34,8 @@
 
 | 프로젝트 | 프로젝트 소개 | 상태 |
 |---|---|:---:|
-| [sleep_detector](https://github.com/eunbipark0223-max/sleep_detector) | 상용차 운전자 졸음 감지 및 능동형 안전 대응 서비스 | 완료 |
-| [seoul_bike](https://github.com/kwu-kdt-ai/seoul_bike) | 서울시 따릉이 데이터 분석 및 대여소 배치 예측 웹 서비스 | 완료 |
+| [sleep_detector](https://github.com/eunbipark0223-max/sleep_detector) | 상용차 운전자 졸음 감지 및 능동형 안전 대응 서비스 | 진행 중 |
+| [seoul_bike](https://github.com/kwu-kdt-ai/seoul_bike) | 서울시 따릉이 데이터 분석 및 대여소 배치 예측 웹 서비스 | 진행 중 |
 
 <!--
 새 프로젝트를 추가할 때:
