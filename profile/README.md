@@ -34,8 +34,8 @@
 
 | 프로젝트 | 프로젝트 소개 | 상태 |
 |---|---|:---:|
-| [sleep_detector](https://github.com/eunbipark0223-max/sleep_detector) | 상용차 운전자 졸음 감지 및 능동형 안전 대응 서비스 | 진행 중 |
 | [seoul_bike](https://github.com/kwu-kdt-ai/seoul_bike) | 서울시 따릉이 데이터 분석 및 대여소 배치 예측 웹 서비스 | 진행 중 |
+| [sleep_detector](https://github.com/eunbipark0223-max/sleep_detector) | 상용차 운전자 졸음 감지 및 능동형 안전 대응 서비스 | 진행 중 |
 
 <!--
 새 프로젝트를 추가할 때:
@@ -44,6 +44,58 @@
 -->
 
 ## 📢 프로젝트 소개
+
+### [seoul_bike](https://github.com/kwu-kdt-ai/seoul_bike)
+
+> 서울시 공공자전거 따릉이의 수요 예측 및 관리자 · 기사 · 일반 회원 맞춤형 대시보드와 재배치 최적화 운영 지원 서비스
+
+- **기간**: 2026.07.06 ~ 2026.08.03<br>
+- **구성**: 수요 예측 파이프라인 · 회원/기사/관리자 웹<br>
+- **기술**: FastAPI · scikit-learn · MLflow · Kakao Maps
+
+<details>
+<summary><b>📁 프로젝트 배경</b></summary>
+  
+- 특정 시간대 · 지역에서 따릉이가 바닥나거나 넘쳐 나는 현상 반복
+- **분석 지역**: 마포구 · 강서구(마곡) · 송파구 · 영등포구(여의도)
+
+</details>
+
+<details>
+<summary><b>📁 핵심 기능</b></summary>
+  
+- **수요 예측**: 대여소별 다음 1시간 대여 · 반납 수요 예측 (MLflow 챔피언 모델)
+- **재배치 지원**: AI 추천 재배치 지시서, 기사용 경로 지도(카카오내비 연동)
+- **회원 기능**: QR 대여 · 반납, 고장 신고, 탄소 저감량 시각화
+- **관리자 대시보드**: Sankey · 히트맵 등 데이터 분석 화면
+
+</details>
+
+<details>
+<summary><b>📁 프로젝트 성과</b></summary>
+
+<table>
+  <tbody>
+    <tr>
+      <td align="left">최종 모델</td>
+      <td align="center"><b>Custom Stacking</b></td>
+    </tr>
+    <tr>
+      <td align="left">대여 수요 RMSLE</td>
+      <td align="center"><b>0.489</b></td>
+    </tr>
+    <tr>
+      <td align="left">반납 수요 RMSLE</td>
+      <td align="center"><b>0.471</b></td>
+    </tr>
+    <tr>
+      <td align="left">대여 수요 MAE</td>
+      <td align="center"><b>1.41대</b></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
 
 ### [sleep_detector](https://github.com/eunbipark0223-max/sleep_detector)
 
@@ -92,58 +144,6 @@
     <tr>
       <td align="left">서버 전송량</td>
       <td align="center"><b>90% 감소</b></td>
-    </tr>
-  </tbody>
-</table>
-
-</details>
-
-### [seoul_bike](https://github.com/kwu-kdt-ai/seoul_bike)
-
-> 서울시 공공자전거 따릉이의 수요 예측 및 관리자 · 기사 · 일반 회원 맞춤형 대시보드와 재배치 최적화 운영 지원 서비스
-
-- **기간**: 2026.07.06 ~ 2026.08.03<br>
-- **구성**: 수요 예측 파이프라인 · 회원/기사/관리자 웹<br>
-- **기술**: FastAPI · scikit-learn · MLflow · Kakao Maps
-
-<details>
-<summary><b>📁 프로젝트 배경</b></summary>
-  
-- 특정 시간대 · 지역에서 따릉이가 바닥나거나 넘쳐 나는 현상 반복
-- **분석 지역**: 마포구 · 강서구(마곡) · 송파구 · 영등포구(여의도)
-
-</details>
-
-<details>
-<summary><b>📁 핵심 기능</b></summary>
-  
-- **수요 예측**: 대여소별 다음 1시간 대여 · 반납 수요 예측 (MLflow 챔피언 모델)
-- **재배치 지원**: AI 추천 재배치 지시서, 기사용 경로 지도(카카오내비 연동)
-- **회원 기능**: QR 대여 · 반납, 고장 신고, 탄소 저감량 시각화
-- **관리자 대시보드**: Sankey · 히트맵 등 데이터 분석 화면
-
-</details>
-
-<details>
-<summary><b>📁 프로젝트 성과</b></summary>
-
-<table>
-  <tbody>
-    <tr>
-      <td align="left">최종 모델</td>
-      <td align="center"><b>Custom Stacking</b></td>
-    </tr>
-    <tr>
-      <td align="left">대여 수요 RMSLE</td>
-      <td align="center"><b>0.489</b></td>
-    </tr>
-    <tr>
-      <td align="left">반납 수요 RMSLE</td>
-      <td align="center"><b>0.471</b></td>
-    </tr>
-    <tr>
-      <td align="left">대여 수요 MAE</td>
-      <td align="center"><b>1.41대</b></td>
     </tr>
   </tbody>
 </table>
